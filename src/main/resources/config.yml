@@ -1,0 +1,88 @@
+system-prefix: "&7[&6&lVulcano&f&lSMP&7] "
+default-prefix: ""
+
+gui:
+  title: "&8Prefix-Auswahl"
+  size: 54
+  confirm-title: "&8Prefix kaufen?"
+
+prefixes:
+  ice:
+    name: "&#80FFFF&lI&#66EEFF&lc&#4CDFFF&le"
+    prefix: "&#80FFFF&lI&#66EEFF&lc&#4CDFFF&le &7"
+    price: 5000
+
+  fire:
+    name: "&#FF3B3B&lF&#FF5A2Ae&#FF7A19&li&#FF9908&lr"
+    prefix: "&#FF3B3B&lF&#FF5A2Ae&#FF7A19&li&#FF9908&lr &7"
+    price: 5000
+
+  lava:
+    name: "&#FF4C1EL&#FF3A21a&#FF2834v&#FF1657a"
+    prefix: "&#FF4C1EL&#FF3A21a&#FF2834v&#FF1657a &7"
+    price: 7000
+
+  toxic:
+    name: "&#7CFF3BT&#63F54Fo&#4AE861x&#31DB75i&#18CE8Cc"
+    prefix: "&#7CFF3BT&#63F54Fo&#4AE861x&#31DB75i&#18CE8Cc &7"
+    price: 7000
+
+  gold:
+    name: "&#FFD94AG&#FFD057o&#FFC664l&#FFBD71d"
+    prefix: "&#FFD94AG&#FFD057o&#FFC664l&#FFBD71d &7"
+    price: 9000
+
+  aqua:
+    name: "&#00FFFFA&#00E5FFq&#00CCFFu&#00B2FFa"
+    prefix: "&#00FFFFA&#00E5FFq&#00CCFFu&#00B2FFa &7"
+    price: 9000
+
+  void:
+    name: "&#7F00FFV&#6800E5o&#5100CBi&#3A00B2d"
+    prefix: "&#7F00FFV&#6800E5o&#5100CBi&#3A00B2d &7"
+    price: 10000
+
+  rose:
+    name: "&#FF8AB2R&#FF7AA8o&#FF6A9Es&#FF5A94e"
+    prefix: "&#FF8AB2R&#FF7AA8o&#FF6A9Es&#FF5A94e &7"
+    price: 10000
+
+  sky:
+    name: "&#7FD4FFS&#6BC9FFk&#57BDFFy"
+    prefix: "&#7FD4FFS&#6BC9FFk&#57BDFFy &7"
+    price: 12000
+
+  shadow:
+    name: "&#555555S&#444444h&#333333a&#222222d&#111111o&#000000w"
+    prefix: "&#555555S&#444444h&#333333a&#222222d&#111111o&#000000w &7"
+    price: 12000
+
+  neon:
+    name: "&#39FF14N&#48FF37e&#57FF59o&#66FF7Bn"
+    prefix: "&#39FF14N&#48FF37e&#57FF59o&#66FF7Bn &7"
+    price: 15000
+
+  galaxy:
+    name: "&#FF00FFG&#E040FFa&#C060FFl&#A070FFa&#8060FFx&#6040FFy"
+    prefix: "&#FF00FFG&#E040FFa&#C060FFl&#A070FFa&#8060FFx&#6040FFy &7"
+    price: 20000
+
+  sunset:
+    name: "&#FF7F00S&#FF6A2Fu&#FF554Es&#FF406Dt&#FF2B8Ce&#FF169Bt"
+    prefix: "&#FF7F00S&#FF6A2Fu&#FF554Es&#FF406Dt&#FF2B8Ce&#FF169Bt &7"
+    price: 20000
+
+  ocean:
+    name: "&#0080FFO&#0070E5c&#0060CBe&#0050B2a&#004099n"
+    prefix: "&#0080FFO&#0070E5c&#0060CBe&#0050B2a&#004099n &7"
+    price: 18000
+
+  candy:
+    name: "&#FF6BDCC&#FF7CC4a&#FF8DACn&#FF9E94d&#FFAF7Cy"
+    prefix: "&#FF6BDCC&#FF7CC4a&#FF8DACn&#FF9E94d&#FFAF7Cy &7"
+    price: 18000
+
+  profi:
+    name: "&#7DAC49P&#79C449r&#73B54Fo&#70A54ff&#6DA454i"
+    prefix: "&#7DAC49P&#79C449r&#73B54Fo&#70A54ff&#6DA454i &7"
+    price: 25000

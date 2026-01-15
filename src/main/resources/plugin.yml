@@ -1,0 +1,59 @@
+name: VulcanoPrefix
+main: net.mathias.vulcanoPrefix.VulcanoPrefixPlugin
+version: 1.0.0
+api-version: 1.20
+author: Mathias
+depend: [Vault]
+softdepend: [Essentials, LuckPerms]
+
+commands:
+  prefix:
+    description: Öffnet die Prefix-GUI
+    usage: /prefix
+    permission: vulcanoprefix.use
+
+  prefixkey:
+    description: Prefix-Keys verwalten
+    usage: /prefixkey <give|list>
+    permission: vulcanoprefix.key.admin
+
+permissions:
+  vulcanoprefix.key.admin:
+    default: op
+  vulcanoprefix.use:
+    default: true
+  vulcanoprefix.admin:
+    default: op
+
+  vulcanoprefix.prefix.ice:
+    default: false
+  vulcanoprefix.prefix.fire:
+    default: false
+  vulcanoprefix.prefix.lava:
+    default: false
+  vulcanoprefix.prefix.toxic:
+    default: false
+  vulcanoprefix.prefix.gold:
+    default: false
+  vulcanoprefix.prefix.aqua:
+    default: false
+  vulcanoprefix.prefix.void:
+    default: false
+  vulcanoprefix.prefix.rose:
+    default: false
+  vulcanoprefix.prefix.sky:
+    default: false
+  vulcanoprefix.prefix.shadow:
+    default: false
+  vulcanoprefix.prefix.neon:
+    default: false
+  vulcanoprefix.prefix.galaxy:
+    default: false
+  vulcanoprefix.prefix.sunset:
+    default: false
+  vulcanoprefix.prefix.ocean:
+    default: false
+  vulcanoprefix.prefix.candy:
+    default: false
+  vulcanoprefix.prefix.profi:
+    default: false
